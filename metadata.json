@@ -1,0 +1,5 @@
+{
+  "name": "Brij Jewellers",
+  "description": "Premium 3D interactive jewellery showroom with virtual try-on and WhatsApp integration.",
+  "requestFramePermissions": ["camera"]
+}
